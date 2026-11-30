@@ -14,11 +14,10 @@ categories:
 tags:
   - Strategies
 cover:
-  src: ../../assets/uploads/posts/new-year-email-subject-lines-banner-1200x630.webp
+  src: ../../assets/uploads/posts/new-year-email-subject-lines-banner-960x720.png
   alt: "New Year Email Subject Lines for Shopify Stores: 70+ Ideas for 2027"
 draft: false
 ---
-
 **The New Year inbox is crowded.** Between year-end sales, thank-you notes, recaps, and resolution emails, your subscribers will see dozens of messages in just a few days. Your subject line decides which ones they open.
 
 The challenge is that “New Year” isn’t one kind of email. A clearance sale, a thank-you, and a fresh-start message each need different words, and each one belongs at a different point in the calendar.
@@ -27,18 +26,19 @@ The challenge is that “New Year” isn’t one kind of email. A clearance sale
 
 This guide gives you **70+ New Year email subject lines for Shopify stores**, grouped by what the email needs to do. You’ll also get five formulas for writing your own, preview text examples, and a send plan.
 
-
 ## 1. Start with the job of the email
 
 Before you pick a subject line, decide what the email is for. The same words won’t work for a sale and a thank-you.
 
+
 | When | Email | What the subject line must do |
-|---|---|---|
+| --------- | ------------------------------- | -------------------------------- |
 | Dec 26–30 | Year-end sale, clearance, recap | Show the offer or the value fast |
 | Dec 31 | Last-call sale | Create real urgency |
 | Jan 1 | New Year greeting | Feel warm, not pushy |
 | Jan 2–10 | Fresh start, resolutions | Connect your product to a goal |
 | Jan 11–31 | Arrivals, restocks, gift cards | Give a reason to come back |
+
 
 Use the sections below like a menu. Pick the group that matches your email, then adapt a line to your offer.
 
@@ -63,7 +63,6 @@ Send these between **Boxing Day and New Year’s Eve**, when shoppers are still 
 
 If you’re planning bigger seasonal campaigns, see our [Black Friday email marketing plan](https://uppush.io/black-friday-email-marketing-plan-for-shopify-2026/) for a countdown you can reuse.
 
-
 ## 3. Year-in-review and thank-you
 
 These emails look back at the year. They work best in the **last days of December**, before your New Year greeting.
@@ -81,7 +80,6 @@ Personalized recaps need purchase data. Brand recaps work for every subscriber, 
 - Thanks for shopping with us in 2026
 - Your year in [category]: top picks
 
-
 ## 4. Happy New Year greetings
 
 A greeting email should feel like a message from a person, not a promotion. Send it on **January 1** or the day after.
@@ -96,7 +94,6 @@ If you include an offer, keep it small and frame it as a thank-you.
 - A New Year note from [founder name]
 - Happy New Year, [first name or “friend”]
 - 2027 is here, and we’re glad you’re with us
-
 
 ## 5. Fresh start and resolutions
 
@@ -133,7 +130,6 @@ For lapsed customers, see our guide on [win-back emails](https://uppush.io/win-b
 - Still on your wishlist? Now [X]% off
 - A fresh drop for the first week of January
 - Planning ahead: Lunar New Year picks are here
-
 
 ## 7. Four styles worth testing
 
@@ -183,7 +179,6 @@ A question must be answered inside the email. Otherwise it feels like clickbait.
 - Which of these will you start with?
 - Missed the sale? Here’s one more chance
 
-
 ## 8. Five formulas to write your own
 
 You don’t always need a template. These formulas help you build a subject line from your own offer.
@@ -220,19 +215,20 @@ You don’t always need a template. These formulas help you build a subject line
 
 Curiosity only works when the payoff is obvious. Never tease something the email doesn’t deliver.
 
-
 ## 9. Pair every subject line with preview text
 
 The subject line gets the open. The **preview text** adds the detail that closes the deal.
 
 Don’t repeat the subject line. Use the preview to add the offer, the deadline, or a reason to open.
 
+
 | Subject line | Preview text |
-|---|---|
+| ----------------------------------------- | -------------------------------------------- |
 | Clearing out 2026: prices drop today | Up to [X]% off while stock lasts |
 | Plan the year ahead, one page at a time | Our top 5 planners to start January right |
 | Got a gift card? Here’s what to buy first | Our favorite picks under [$X] |
 | Last call: sale ends tonight at 11:59 | Your cart is waiting, free shipping included |
+
 
 ---
 
@@ -260,13 +256,13 @@ Skip all caps, repeated exclamation marks, and misleading prefixes. They can hur
 
 If the subject line promises a gift card guide, the email needs to deliver one. Trust is worth more than one extra open.
 
-
 ## 11. Your New Year send plan
 
 Use this calendar to decide **which kind of subject line to use and when.**
 
+
 | Date | Email | Subject line section |
-|---|---|---|
+| --------- | ---------------------------------- | -------------------- |
 | Dec 26–30 | Year-end sale and clearance | Section 2 |
 | Dec 28–30 | Year-in-review and thank-you | Section 3 |
 | Dec 31 | Last-call sale | Section 2 |
@@ -275,8 +271,8 @@ Use this calendar to decide **which kind of subject line to use and when.**
 | Jan 11–24 | Arrivals, restocks, gift cards | Section 6 |
 | Jan 25–31 | Lunar New Year teaser (February 6) | Section 6 |
 
-You don’t need to send every email. Choose the ones that fit your products, and send extra emails to **engaged subscribers only.**
 
+You don’t need to send every email. Choose the ones that fit your products, and send extra emails to **engaged subscribers only.**
 
 ## 12. Schedule your New Year emails with Uppush
 
@@ -301,7 +297,6 @@ Shoppers who browsed and left over the holidays are also worth a follow-up. See 
 A simple workflow:
 
 Create a campaign → Choose your audience → Design the email → Write the subject line → Schedule the send → Check the reports
-
 
 ## Common New Year subject line mistakes
 
@@ -334,7 +329,6 @@ A clever line that leads to a generic email costs you trust.
 A line that works for another brand may not work for yours.
 
 **Better approach:** Test two versions on your largest sends and keep the winner.
-
 
 ## Final thoughts
 

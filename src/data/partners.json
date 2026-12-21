@@ -1,6 +1,22 @@
 {
   "apps": [
     {
+      "name": "Buy Me: Sticky Add To Cart Bar",
+      "category": "Cart Customization",
+      "description": "Boost sales with a seamless shopping experience that reduces buying friction and helps customers purchase with confidence.",
+      "reviews": "173+",
+      "logo": "../assets/partners/Buy-Me-Logo.avif",
+      "url": "https://makeprosimp.com/partnership/uppush-pushup-notification-marketing-buystro"
+    },
+    {
+      "name": "Slider Revolution & Sections",
+      "category": "Page builder",
+      "description": "Build hero banners, sliders, carousels, galleries and video banners from 692+ templates, no code needed.",
+      "reviews": "188+",
+      "logo": "../assets/partners/log_silder.avif",
+      "url": "https://apps.shopify.com/revolution-slider?utm_source=in_site_partner_page&utm_medium=uppush&utm_campaign=partnership_uppush"
+    },
+    {
       "name": "Uppush Order Limit & Quantity Breaks",
       "category": "Order limit & quantity breaks",
       "description": "Set order limits and quantity breaks to control orders and boost sales with tiered discounts.",

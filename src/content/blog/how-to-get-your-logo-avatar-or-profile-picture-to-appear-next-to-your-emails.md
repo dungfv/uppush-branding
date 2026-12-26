@@ -68,7 +68,7 @@ So you don’t want to pay $1,500/yr for a VMC but still want your logo or Avata
 
 **Option 2:** If you don’t pay for Google Workspace, there’s another workaround. It involves setting up a generic Google Account using your business email as the login.
 
-You can follow _[this guide to do it](https://utechpia.com/how-to-add-an-email-profile-picture-to-any-domain-email-address/)_. We’ve heard this works _most_ of the time but is not as reliable as having a paid Google Workspace account.
+You can follow _[this guide to do it](https://web.archive.org/web/20260608043611/https://utechpia.com/how-to-add-an-email-profile-picture-to-any-domain-email-address/)_. We’ve heard this works _most_ of the time but is not as reliable as having a paid Google Workspace account.
 
 ## Microsoft 365 hosted email: best for Outlook
 

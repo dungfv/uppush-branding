@@ -52,7 +52,8 @@ Nothing elaborate. Your store name, a postal address, and a visible link that sa
 Email footer — preview
 
 © Northwind Coffee Co.  
-84 Harbour Road, Wellington, New Zealand, 6011[Unsubscribe](https://8605e5e7-b8a3-42c7-82a9-4933deab7967.frame.claudeusercontent.com/_f/1783876357-98d9/#unsubscribe)  |  [Visit store](https://8605e5e7-b8a3-42c7-82a9-4933deab7967.frame.claudeusercontent.com/_f/1783876357-98d9/#store)
+84 Harbour Road, Wellington, New Zealand, 6011  
+Unsubscribe | Visit store
 
 ### Don’t hide it
 

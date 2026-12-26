@@ -3,6 +3,7 @@ title: "Cyber Monday Email Marketing for Shopify: 3 Campaigns to Send This Weeke
 description: "Cyber Monday is Nov 30. Send these 3 email campaigns this weekend:
   a second-chance reminder, a Monday launch and a last-chance email, with
   subject lines."
+seoTitle: "Cyber Monday Email Marketing for Shopify: 3 Campaigns"
 pubDate: 2026-11-27
 updatedDate: 2026-11-27
 author: Leo Uppush

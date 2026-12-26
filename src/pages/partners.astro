@@ -42,7 +42,7 @@ const perks: { icon: IconName; title: string; body: string }[] = [
         partners.map(({ data }) => (
           <li class="group relative flex flex-col rounded-(--radius-card) border border-line bg-surface p-6 transition-colors hover:border-line-strong">
             <div class="flex items-center gap-4">
-              <Image src={data.logo} alt="" width={56} height={56} class="size-14 rounded-xl border border-line object-cover" />
+              <Image src={data.logo} alt={`${data.name} logo`} width={56} height={56} class="size-14 rounded-xl border border-line object-cover" />
               <div>
                 <h3 class="font-semibold tracking-tight">
                   <a href={data.url} target="_blank" rel="noopener sponsored" class="after:absolute after:inset-0">
